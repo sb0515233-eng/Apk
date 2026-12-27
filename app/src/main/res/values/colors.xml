@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#0B0B0D</color>
+    <color name="card">#18181C</color>
+    <color name="text">#F2F2F2</color>
+    <color name="muted">#9A9AA3</color>
+    <color name="red">#E53935</color>
+    <color name="crimson">#C2185B</color>
+    <color name="orange">#F4511E</color>
+</resources>
